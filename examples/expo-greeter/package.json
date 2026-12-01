@@ -28,7 +28,7 @@
     "@rn-cross-platform-docs/zensical": "workspace:*",
     "@types/react": "~19.3.0",
     "expo": "^58.0.21",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-native": "0.88.1",
     "typescript": "~6.0.3"
   },
