@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.1](https://github.com/RasmusKard/rn-cross-platform-docs/compare/v2.1.0...v2.1.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** Bump markdown ([#106](https://github.com/RasmusKard/rn-cross-platform-docs/issues/106)) ([0a66006](https://github.com/RasmusKard/rn-cross-platform-docs/commit/0a66006e661caf30d427c1bbc3cc65c731cf3e3a))
+* **deps:** Bump zensical from 0.1.3 to 0.1.4 in /plugins/zensical ([#107](https://github.com/RasmusKard/rn-cross-platform-docs/issues/107)) ([4918fa9](https://github.com/RasmusKard/rn-cross-platform-docs/commit/4918fa96f1dedf506bf5ee8624b9f882f44cc675))
+
 ## [2.1.0](https://github.com/RasmusKard/rn-cross-platform-docs/compare/v2.0.3...v2.1.0) (2026-11-24)
 
 
