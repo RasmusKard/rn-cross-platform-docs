@@ -46,10 +46,10 @@
     "typedoc-plugin-markdown": "4.14.1"
   },
   "devDependencies": {
-    "@types/node": "22.20.7",
-    "markdown-it": "15.0.3",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "@types/node": "22.20.8",
+    "markdown-it": "15.2.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "typedoc": "0.28.20",
     "typedoc-plugin-markdown": "4.14.1",
     "typescript": "6.0.3"
