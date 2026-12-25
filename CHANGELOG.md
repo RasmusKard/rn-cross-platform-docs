@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.2](https://github.com/RasmusKard/rn-cross-platform-docs/compare/v2.1.1...v2.1.2) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** Bump pyyaml from 6.0.4 to 6.0.5 in /plugins/zensical ([#128](https://github.com/RasmusKard/rn-cross-platform-docs/issues/128)) ([0fc4b35](https://github.com/RasmusKard/rn-cross-platform-docs/commit/0fc4b355562caf38572829b6b5841e4f22b7d593))
+* **deps:** Bump zensical from 0.1.5 to 0.1.7 in /plugins/zensical ([#129](https://github.com/RasmusKard/rn-cross-platform-docs/issues/129)) ([53041f2](https://github.com/RasmusKard/rn-cross-platform-docs/commit/53041f2728dc588815e939f1c4a3185bbf5a0168))
+
 ## [2.1.1](https://github.com/RasmusKard/rn-cross-platform-docs/compare/v2.1.0...v2.1.1) (2026-12-12)
 
 
